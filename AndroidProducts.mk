@@ -18,4 +18,5 @@ PRODUCT_MAKEFILES := \
 
 COMMON_LUNCH_CHOICES := \
     havoc_j7xelte-userdebug \
+    havoc_j7xelte-user \
     havoc_j7xelte-eng
