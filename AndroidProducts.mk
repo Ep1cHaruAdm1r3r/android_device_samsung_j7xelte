@@ -17,5 +17,5 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/havoc_j7xelte.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_j7xelte-userdebug \
-    lineage_j7xelte-eng
+    havoc_j7xelte-userdebug \
+    havoc_j7xelte-eng
